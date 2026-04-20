@@ -1,0 +1,248 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #f4f4f9; 
+    min-width: 1200px; 
+    overflow-x: auto; 
+}
+
+.container {
+    width: 1200px; 
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* HEADER */
+header {
+    background-color: #1a2a4d; 
+    padding: 15px 0;
+    min-width: 1200px; 
+    width: 100%;       
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    color: #ffb400;
+    font-weight: 800;
+    font-size: 28px;
+}
+
+.search-container {
+    flex-grow: 0.6;
+}
+
+.search-container input {
+    width: 100%;
+    padding: 10px 20px;
+    border-radius: 25px;
+    border: none;
+    outline: none;
+}
+
+.auth-menu {
+    display: flex;
+    align-items: center;
+    color: #ffb400;
+    gap: 10px;
+}
+
+.user-icon {
+    width: 35px;
+    height: 35px;
+    background-color: white;
+    border-radius: 50%;
+}
+
+.auth-menu a {
+    color: #ffb400;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* NAVIGASI KATEGORI */
+.category-nav {
+    background-color: #a52a2a; 
+    min-width: 1200px; 
+    width: 100%;       
+}
+
+.nav-links {
+    display: flex;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a.active, .nav-links a:hover {
+    background-color: #ffb400;
+    color: #000;
+}
+
+/* HERO / BANNER GAMBAR */
+.hero {
+    padding: 40px 0;
+}
+
+.banner-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 20px;
+}
+
+.banner-item {
+    background-color: #999; 
+    height: 250px; 
+    border-radius: 8px;
+    position: relative; 
+    overflow: hidden; 
+    cursor: pointer;
+    background-size: cover;
+    background-position: center; 
+    transition: transform 0.3s ease, box-shadow 0.3s ease; 
+}
+
+.banner-item:hover {
+    transform: scale(1.05); 
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2); 
+}
+
+.banner-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6); 
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    opacity: 0; 
+    transition: opacity 0.3s ease; 
+}
+
+.banner-item:hover .banner-overlay {
+    opacity: 1; 
+}
+
+/* TRENDING SECTION */
+.trending {
+    background-color: #1e2c4f; 
+    padding-bottom: 50px;
+    position: relative;
+    min-width: 1200px; 
+    width: 100%;       
+}
+
+.trending::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background-color: #3b4b71;
+}
+
+.trending-label {
+    background-color: #1e2c4f;
+    display: inline-block;
+    padding: 10px 45px 10px 20px;
+    position: absolute;
+    top: -20px; 
+    left: 40px; 
+    clip-path: polygon(0 0, 85% 0, 100% 100%, 0% 100%); 
+    border-top: 2px solid #3b4b71;
+    border-left: 2px solid #3b4b71;
+}
+
+.trending-label span {
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.game-list {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding-top: 60px; 
+}
+
+.game-item {
+    width: 100px;
+    text-align: center;
+}
+
+.game-card {
+    background-color: #ffffff;
+    width: 90px;  
+    height: 90px; 
+    margin: 0 auto 10px;
+    border-radius: 15px; 
+    overflow: hidden; 
+    transition: transform 0.3s ease; 
+    cursor: pointer;
+}
+
+.game-card:hover {
+    transform: scale(1.10);
+}
+
+.game-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+}
+.game-title {
+    color: white;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    display: block; 
+    line-height: 1.4; 
+    word-wrap: break-word; 
+}
+
+footer {
+    padding: 50px 0;
+    background-color: white;
+    min-width: 1200px; 
+    width: 100%;       
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+.footer-col h4 {
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+.footer-col p {
+    font-size: 13px;
+    line-height: 1.6;
+    color: #555;
+}
